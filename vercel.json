@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/**/*.js", "use": "@vercel/node" },
+    { "src": "src/**/*.html", "use": "@vercel/static" },
+    { "src": "src/**", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/", "dest": "/src/index.html" },
+    { "src": "/menu", "dest": "/src/menu.html" },
+    { "src": "/about", "dest": "/src/about.html" },
+    { "src": "/contact", "dest": "/src/contact.html" }
+  ]
+}
+g

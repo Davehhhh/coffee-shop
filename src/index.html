@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bean & Brew — Coffee Shop</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Bean & Brew</h1>
+      <nav>
+        <a href="/src/index.html">Home</a>
+        <a href="/src/menu.html">Menu</a>
+        <a href="/src/about.html">About</a>
+        <a href="/src/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Welcome to Bean & Brew</h2>
+      <p>Local coffee. Friendly baristas. Ask our assistant for menu, hours, or recommendations.</p>
+    </section>
+
+    <section class="menu-preview">
+      <h3>Popular</h3>
+      <ul>
+        <li>Espresso — 80 PHP</li>
+        <li>Cappuccino — 120 PHP</li>
+        <li>Cold Brew — 140 PHP</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Chat widget toggle -->
+  <div id="chat-widget" class="chat-widget">
+    <button id="chat-toggle" class="chat-toggle">Chat ☕</button>
+
+    <div id="chat-panel" class="chat-panel hidden">
+      <div class="chat-header">
+        <strong>Bean & Brew Assistant</strong>
+        <button id="chat-close" class="close-btn">✕</button>
+      </div>
+
+      <div id="chat-messages" class="chat-messages"></div>
+
+      <form id="chat-form" class="chat-form">
+        <input id="chat-input" type="text" placeholder="Ask about menu, hours, or orders..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+
+      <div id="chat-status" class="chat-status"></div>
+    </div>
+  </div>
+
+  <script src="/src/chat-client.js"></script>
+</body>
+</html>
